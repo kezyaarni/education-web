@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 180 100% 10%;
+
+    --card: 30 40% 96%;
+    --card-foreground: 180 100% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 180 100% 10%;
+
+    /* Dark teal - primary brand color */
+    --primary: 172 75% 19%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Light mint green - secondary sections */
+    --secondary: 184 58% 88%;
+    --secondary-foreground: 172 75% 19%;
+
+    /* Peachy beige - hero and alternating sections */
+    --muted: 30 40% 96%;
+    --muted-foreground: 180 100% 10%;
+
+    /* Coral/salmon - CTA buttons */
+    --accent: 10 70% 62%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 20% 85%;
+    --input: 30 20% 85%;
+    --ring: 172 75% 19%;
+
+    --radius: 9999px;
+
+    /* Section backgrounds */
+    --section-beige: 30 40% 96%;
+    --section-mint: 184 58% 88%;
+    --section-teal: 172 75% 19%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
